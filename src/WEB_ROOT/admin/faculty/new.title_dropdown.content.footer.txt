@@ -1,0 +1,32 @@
+<span id="title_dropdown">
+	<select id="title_select" name="title">
+		<option value="">(none)</option>
+		~[tlist_sql;
+			select
+				distinct title
+			from
+				teachers
+			where
+				status = 1
+				and title is not null
+			order by
+				title
+		;]
+		<option value="~(title)">~(title)</option>
+		[/tlist_sql]
+	</select>
+	<a href="#" onclick="manual_title();">Other</a>
+</span>
+
+<script>	
+	$j(document).ready(function()
+	{
+		$j("input[name='title']").addClass("hidden").prop("disabled",true);
+		$j("input[name='title']").after($j("span#title_dropdown"));
+	});
+	function manual_title()
+	{
+		$j("span#title_dropdown,#title_select").addClass("hidden").prop("disabled",true);
+		$j("input[name='title']").removeClass("hidden").prop("disabled",false);
+	}
+</script>
