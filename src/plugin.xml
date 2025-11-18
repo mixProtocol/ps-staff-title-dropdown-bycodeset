@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin xmlns="http://plugin.powerschool.pearson.com"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		description="Staff Title Dropdown by Codeset"
+		name="Staff Title Dropdown by Codeset"
+		version="20251118.01"
+		xsi:schemaLocation="http://plugin.powerschool.pearson.com plugin.xsd">
+		
+	<publisher name="George Skuse">
+		<contact email="george.skuse@watertown.k12.ma.us"/>
+	</publisher>
+
+  <autoinstall required="true">
+      <autoenable required="true" />
+      <autoredeploy />
+  </autoinstall>
+
+</plugin>
